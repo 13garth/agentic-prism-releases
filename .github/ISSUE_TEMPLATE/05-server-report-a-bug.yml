@@ -1,0 +1,44 @@
+name: Agentic Prism Server · Report a bug
+description: Report a problem with Server setup, device pairing or shared boards.
+labels: ["bug", "Agentic Prism Server", "area: server"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Agentic Prism Server** · Report a bug
+
+        **This issue is public.** Use a short title and a fictional example. Leave out personal details, customer information, files, screenshots, logs, paths, credentials, connection details and private links.
+        Do not repeat an action that could change or delete data just to reproduce a bug.
+        Keep CVs, messages, invitation codes, private repository details and extension packages out of public issues.
+  - type: textarea
+    id: steps
+    attributes:
+      label: What steps led to the problem?
+      description: Describe one bug per issue. Mention any other product areas involved.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect?
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: What happened instead?
+      description: Summarize any error in your own words.
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Relevant versions
+      description: Include the product, operating system or browser versions you know.
+  - type: checkboxes
+    id: public
+    attributes:
+      label: Before posting
+      options:
+        - label: I checked the title and description for private information and understand this issue is public.
+          required: true

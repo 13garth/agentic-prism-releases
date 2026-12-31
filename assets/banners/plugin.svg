@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="360" viewBox="0 0 1440 360" role="img">
+<title>Prism for Codex — Take an idea from chat to your Board.</title>
+<defs>
+<linearGradient id="accent"><stop stop-color="#68f3ec"/><stop offset="1" stop-color="#018cc5"/></linearGradient>
+<linearGradient id="ink"><stop stop-color="#68f3ec" stop-opacity="0"/><stop offset=".45" stop-color="#68f3ec"/><stop offset="1" stop-color="#018cc5"/></linearGradient>
+<radialGradient id="glow" cx="80%" cy="50%" r="53%"><stop stop-color="#018cc5" stop-opacity=".65"/><stop offset=".5" stop-color="#018cc5" stop-opacity=".19"/><stop offset="1" stop-color="#081328" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="1440" height="360" fill="#081328"/><rect width="1440" height="360" fill="url(#glow)"/>
+<path d="M460 235 C740 390 810 20 1020 110 S1320 160 1580 -40" fill="none" stroke="url(#ink)" stroke-width="1.3" opacity="0.16"/>
+<path d="M460 241 C740 384 810 24 1020 114 S1320 167 1580 -34" fill="none" stroke="url(#ink)" stroke-width="1.3" opacity="0.17"/>
+<path d="M460 247 C740 378 810 28 1020 118 S1320 174 1580 -28" fill="none" stroke="url(#ink)" stroke-width="1.3" opacity="0.18"/>
+<path d="M460 253 C740 372 810 32 1020 122 S1320 181 1580 -22" fill="none" stroke="url(#ink)" stroke-width="1.3" opacity="0.19"/>
+<path d="M460 259 C740 366 810 36 1020 126 S1320 188 1580 -16" fill="none" stroke="url(#ink)" stroke-width="1.3" opacity="0.20"/>
+<path d="M460 265 C740 360 810 40 1020 130 S1320 195 1580 -10" fill="none" stroke="url(#ink)" stroke-width="1.3" opacity="0.21"/>
+<path d="M460 271 C740 354 810 44 1020 134 S1320 202 1580 -4" fill="none" stroke="url(#ink)" stroke-width="1.3" opacity="0.23"/>
+<path d="M460 277 C740 348 810 48 1020 138 S1320 209 1580 2" fill="none" stroke="url(#ink)" stroke-width="1.3" opacity="0.24"/>
+<path d="M460 283 C740 342 810 52 1020 142 S1320 216 1580 8" fill="none" stroke="url(#ink)" stroke-width="1.3" opacity="0.25"/>
+<path d="M460 289 C740 336 810 56 1020 146 S1320 223 1580 14" fill="none" stroke="url(#ink)" stroke-width="1.3" opacity="0.26"/>
+<path d="M460 295 C740 330 810 60 1020 150 S1320 230 1580 20" fill="none" stroke="url(#ink)" stroke-width="1.3" opacity="0.27"/>
+<path d="M460 301 C740 324 810 64 1020 154 S1320 237 1580 26" fill="none" stroke="url(#ink)" stroke-width="1.3" opacity="0.28"/>
+<path d="M460 307 C740 318 810 68 1020 158 S1320 244 1580 32" fill="none" stroke="url(#ink)" stroke-width="1.3" opacity="0.29"/>
+<path d="M460 313 C740 312 810 72 1020 162 S1320 251 1580 38" fill="none" stroke="url(#ink)" stroke-width="1.3" opacity="0.30"/>
+<path d="M460 319 C740 306 810 76 1020 166 S1320 258 1580 44" fill="none" stroke="url(#ink)" stroke-width="1.3" opacity="0.31"/>
+<path d="M460 325 C740 300 810 80 1020 170 S1320 265 1580 50" fill="none" stroke="url(#ink)" stroke-width="1.3" opacity="0.32"/>
+<path d="M460 331 C740 294 810 84 1020 174 S1320 272 1580 56" fill="none" stroke="url(#ink)" stroke-width="1.3" opacity="0.34"/>
+<path d="M460 337 C740 288 810 88 1020 178 S1320 279 1580 62" fill="none" stroke="url(#ink)" stroke-width="1.3" opacity="0.35"/>
+<path d="M460 343 C740 282 810 92 1020 182 S1320 286 1580 68" fill="none" stroke="url(#ink)" stroke-width="1.3" opacity="0.36"/>
+<path d="M460 349 C740 276 810 96 1020 186 S1320 293 1580 74" fill="none" stroke="url(#ink)" stroke-width="1.3" opacity="0.37"/>
+<path d="M460 355 C740 270 810 100 1020 190 S1320 300 1580 80" fill="none" stroke="url(#ink)" stroke-width="1.3" opacity="0.38"/>
+<path d="M460 361 C740 264 810 104 1020 194 S1320 307 1580 86" fill="none" stroke="url(#ink)" stroke-width="1.3" opacity="0.39"/>
+<path d="M460 367 C740 258 810 108 1020 198 S1320 314 1580 92" fill="none" stroke="url(#ink)" stroke-width="1.3" opacity="0.40"/>
+<path d="M460 373 C740 252 810 112 1020 202 S1320 321 1580 98" fill="none" stroke="url(#ink)" stroke-width="1.3" opacity="0.41"/>
+<path d="M460 379 C740 246 810 116 1020 206 S1320 328 1580 104" fill="none" stroke="url(#ink)" stroke-width="1.3" opacity="0.42"/>
+<ellipse cx="1140" cy="180" rx="178" ry="116" transform="rotate(-18 1140 180)" fill="none" stroke="#68f3ec" stroke-opacity=".28" stroke-width="1.6" /><ellipse cx="1140" cy="180" rx="224" ry="136" transform="rotate(-18 1140 180)" fill="none" stroke="#68f3ec" stroke-opacity=".28" stroke-width="1.6" /><ellipse cx="1140" cy="180" rx="270" ry="156" transform="rotate(-18 1140 180)" fill="none" stroke="#68f3ec" stroke-opacity=".28" stroke-width="1.6" stroke-dasharray="3 9"/><circle cx="1140" cy="180" r="104" fill="#0b1532" stroke="url(#accent)" stroke-width="3"/><g transform="translate(1140 180) scale(4.7) translate(-28 -27)">  <g transform="translate(12 11) scale(.5)">
+    <rect x="3" y="3" width="58" height="58" rx="14" fill="#0a2543" stroke="#315f91" stroke-width="2"/>
+    <path d="M32 12 51 45 13 45Z" fill="none" stroke="#93c5fd" stroke-width="3" stroke-linejoin="round"/>
+    <path d="M32 20v7M20.5 41.5l7-4.4M43.5 41.5l-7-4.4" fill="none" stroke="#4f83ba" stroke-width="2.5" stroke-linecap="round"/>
+    <g stroke="#fff" stroke-opacity=".35" stroke-width=".35">
+    <circle cx="32" cy="14" r="7.8" fill="#60a5fa"/>
+    <circle cx="14.5" cy="46" r="7.8" fill="#67e8f9"/>
+    <circle cx="49.5" cy="46" r="7.8" fill="#c4b5fd"/>
+    </g>
+    <g fill="none" stroke="#fff" stroke-opacity=".12" stroke-width=".6">
+    <circle cx="32" cy="14" r="4.65"/>
+    <circle cx="14.5" cy="46" r="4.65"/>
+    <circle cx="49.5" cy="46" r="4.65"/>
+    </g>
+    <path d="M32 22 41 27.25v10.5L32 43l-9-5.25v-10.5Z" fill="#f4f8ff" stroke="#0a2543" stroke-width="2" stroke-linejoin="round"/>
+    <path fill="#0a2746" d="M28.5 30.5v-3a1 1 0 0 1 2 0v3h3v-3a1 1 0 0 1 2 0v3H36a.75.75 0 0 1 .75.75V32A4.75 4.75 0 0 1 33 36.64v1.11a1 1 0 0 1-2 0v-1.11A4.75 4.75 0 0 1 27.25 32v-.75a.75.75 0 0 1 .75-.75Z"/>
+  </g>
+</g>
+<g font-family="Segoe UI,Arial,sans-serif"><path stroke="#68f3ec" stroke-width="4" d="M76 84h52"/><text x="146" y="91" fill="#68f3ec" font-size="21" font-weight="700" letter-spacing="4">CODEX PLUGIN</text>
+<text x="72" y="196" fill="#f3f7ff" font-weight="700" font-size="84" letter-spacing="-2.6">Prism for Codex</text><text x="76" y="260" font-size="34" fill="#c6d9f4">Take an idea from chat to your Board.</text></g></svg>

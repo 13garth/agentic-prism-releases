@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="224" height="56" viewBox="0 0 224 56" role="img">
+  <title>Agentic Prism (current page)</title>
+  <style>
+    .surface { fill: #eaf4ff; stroke: #2464a7 }
+    .label { fill: #1f2937 }
+    .accent { fill: #2464a7 }
+    @media (prefers-color-scheme: dark) {
+      .surface { fill: #0e2842; stroke: #82bcf9 }
+      .label { fill: #f0f6fc }
+      .accent { fill: #82bcf9 }
+    }
+  </style>
+  <rect class="surface" x="1" y="1" width="222" height="52" rx="10" stroke-width="1.8"/>
+  <g transform="translate(12 11) scale(.5)">
+    <rect x="3" y="3" width="58" height="58" rx="14" fill="#0a2543" stroke="#315f91" stroke-width="2"/>
+    <path d="M32 12 51 45 13 45Z" fill="none" stroke="#93c5fd" stroke-width="3" stroke-linejoin="round"/>
+    <path d="M32 20v7M20.5 41.5l7-4.4M43.5 41.5l-7-4.4" fill="none" stroke="#4f83ba" stroke-width="2.5" stroke-linecap="round"/>
+    <g stroke="#fff" stroke-opacity=".35" stroke-width=".35">
+    <circle cx="32" cy="14" r="7.8" fill="#60a5fa"/>
+    <circle cx="14.5" cy="46" r="7.8" fill="#67e8f9"/>
+    <circle cx="49.5" cy="46" r="7.8" fill="#c4b5fd"/>
+    </g>
+    <g fill="none" stroke="#fff" stroke-opacity=".12" stroke-width=".6">
+    <circle cx="32" cy="14" r="4.65"/>
+    <circle cx="14.5" cy="46" r="4.65"/>
+    <circle cx="49.5" cy="46" r="4.65"/>
+    </g>
+    <path d="M32 23.5 40 28v9l-8 4.5-8-4.5v-9Z" fill="#f4f8ff" stroke="#0a2543" stroke-width="2" stroke-linejoin="round"/>
+    <circle cx="32" cy="32.5" r="2.4" fill="#0a2746"/>
+  </g>
+  <text class="label" x="53" y="32" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="14" font-weight="600" letter-spacing="-.25">Agentic Prism</text>
+  <rect class="accent" x="34" y="50" width="156" height="4" rx="2"/>
+</svg>

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="224" height="56" viewBox="0 0 224 56" role="img">
+  <title>Overview (current page)</title>
+  <style>
+    .surface { fill: #eaf4ff; stroke: #2464a7 }
+    .label { fill: #1f2937 }
+    .accent { fill: #2464a7 }
+    @media (prefers-color-scheme: dark) {
+      .surface { fill: #0e2842; stroke: #82bcf9 }
+      .label { fill: #f0f6fc }
+      .accent { fill: #82bcf9 }
+    }
+  </style>
+  <rect class="surface" x="1" y="1" width="222" height="52" rx="10" stroke-width="1.8"/>
+  <g fill="none" stroke="#57c5e1" stroke-width="2.4" stroke-linejoin="round"><path d="M15 27 28 15l13 12v12H31v-9h-6v9H15Z" fill="#132f4c"/></g>
+  <text class="label" x="53" y="32" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="14" font-weight="600" letter-spacing="-.25">Overview</text>
+  <rect class="accent" x="34" y="50" width="156" height="4" rx="2"/>
+</svg>

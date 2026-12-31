@@ -1,0 +1,35 @@
+name: Agentic Prism Server · Ask for help
+description: Get help with Server setup, device pairing or shared boards.
+labels: ["question", "Agentic Prism Server", "area: server"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Agentic Prism Server** · Ask for help
+
+        **This issue is public.** Use a short title and made-up examples. Leave out personal details, customer information, files, screenshots, logs, paths, credentials, connection details and private links.
+        Keep CVs, messages, invitation codes, private repository details and extension packages out of public issues.
+  - type: textarea
+    id: question
+    attributes:
+      label: What are you trying to do?
+      description: Describe your goal and where you got stuck.
+    validations:
+      required: true
+  - type: textarea
+    id: tried
+    attributes:
+      label: What have you tried so far?
+      description: Summarize any message you saw in your own words.
+  - type: input
+    id: environment
+    attributes:
+      label: Relevant versions
+      description: Include the product, operating system or browser versions you know.
+  - type: checkboxes
+    id: public
+    attributes:
+      label: Before posting
+      options:
+        - label: I checked the title and description for private information and understand this issue is public.
+          required: true

@@ -1,0 +1,31 @@
+name: Agentic Prism Server · Suggest a feature
+description: Suggest a change to Server setup, device pairing or shared boards.
+labels: ["enhancement", "Agentic Prism Server", "area: server"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Agentic Prism Server** · Suggest a feature
+
+        **This request will be public.** Use a fictional example. Omit customer details, code, files, screenshots, logs, paths, credentials and private links.
+        Keep CVs, messages, invitation codes, private repository details and extension packages out of public issues.
+  - type: textarea
+    id: goal
+    attributes:
+      label: What are you trying to accomplish?
+      description: Explain the step that is difficult today and who it affects.
+    validations:
+      required: true
+  - type: textarea
+    id: outcome
+    attributes:
+      label: How would you know the change worked?
+    validations:
+      required: true
+  - type: checkboxes
+    id: public
+    attributes:
+      label: Before posting
+      options:
+        - label: I checked the title and description for private information and understand this request is public.
+          required: true

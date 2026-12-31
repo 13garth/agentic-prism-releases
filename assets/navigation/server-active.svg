@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="224" height="56" viewBox="0 0 224 56" role="img">
+  <title>Agentic Prism Server (current page)</title>
+  <style>
+    .surface { fill: #f8f2ff; stroke: #8250ca }
+    .label { fill: #1f2937 }
+    .accent { fill: #8250ca }
+    @media (prefers-color-scheme: dark) {
+      .surface { fill: #291c3d; stroke: #c69bff }
+      .label { fill: #f0f6fc }
+      .accent { fill: #c69bff }
+    }
+  </style>
+  <rect class="surface" x="1" y="1" width="222" height="52" rx="10" stroke-width="1.8"/>
+  <g transform="translate(12 11) scale(.5)">
+    <defs>
+    <linearGradient id="face0" gradientUnits="userSpaceOnUse" x1="32" y1="30" x2="32" y2="19.5">
+    <stop stop-color="#a356bc"/>
+    <stop offset="1" stop-color="#66307e"/>
+    </linearGradient>
+    <linearGradient id="face1" gradientUnits="userSpaceOnUse" x1="32" y1="30" x2="41.1" y2="35.25">
+    <stop stop-color="#74298a"/>
+    <stop offset="1" stop-color="#45195a"/>
+    </linearGradient>
+    <linearGradient id="face2" gradientUnits="userSpaceOnUse" x1="32" y1="30" x2="22.9" y2="35.25">
+    <stop stop-color="#8842b3"/>
+    <stop offset="1" stop-color="#592773"/>
+    </linearGradient>
+    <linearGradient id="arm0" gradientUnits="userSpaceOnUse" x1="5" y1="0" x2="21" y2="0">
+    <stop stop-color="#fff4ff"/>
+    <stop offset="1" stop-color="#da98fd"/>
+    </linearGradient>
+    <linearGradient id="arm1" gradientUnits="userSpaceOnUse" x1="5" y1="0" x2="21" y2="0">
+    <stop stop-color="#fff4ff"/>
+    <stop offset="1" stop-color="#f7c7ff"/>
+    </linearGradient>
+    <linearGradient id="arm2" gradientUnits="userSpaceOnUse" x1="5" y1="0" x2="21" y2="0">
+    <stop stop-color="#fff4ff"/>
+    <stop offset="1" stop-color="#d886f9"/>
+    </linearGradient>
+    </defs>
+    <rect x="2" y="2" width="60" height="60" rx="15" fill="#33133f" stroke="#79428c" stroke-width="2"/>
+    <path d="M32 30 L13.8 19.5 50.2 19.5Z" fill="url(#face0)"/>
+    <path d="M32 30 L50.2 19.5 32 51Z" fill="url(#face1)"/>
+    <path d="M32 30 L32 51 13.8 19.5Z" fill="url(#face2)"/>
+    <path transform="translate(32 30) rotate(-150.018)" d="M0 0H21" stroke="url(#arm0)" stroke-width="2.95" stroke-linecap="round" fill="none"/>
+    <path transform="translate(32 30) rotate(-29.982)" d="M0 0H21" stroke="url(#arm1)" stroke-width="2.95" stroke-linecap="round" fill="none"/>
+    <path transform="translate(32 30) rotate(90)" d="M0 0H21" stroke="url(#arm2)" stroke-width="2.95" stroke-linecap="round" fill="none"/>
+    <g opacity=".22">
+    <circle cx="13.8" cy="19.5" r="8" fill="#d08ff7" />
+    <circle cx="50.2" cy="19.5" r="8" fill="#edc1f3" />
+    <circle cx="32" cy="51" r="8" fill="#cf77ee" />
+    </g>
+    <circle cx="13.8" cy="19.5" r="4.75" fill="#d08ff7" />
+    <circle cx="50.2" cy="19.5" r="4.75" fill="#edc1f3" />
+    <circle cx="32" cy="51" r="4.75" fill="#cf77ee" />
+    <g transform="translate(32 30)">
+    <path d="M0 -9 8 -4.5V4.5L0 9 -8 4.5V-4.5Z" fill="#fcf5fe" stroke="#33133f" stroke-linejoin="round" stroke-width="1.5"/>
+    <circle r="2.4" fill="#351442"/>
+    </g>
+  </g>
+  <text class="label" x="53" y="32" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="14" font-weight="600" letter-spacing="-.25">Agentic Prism Server</text>
+  <rect class="accent" x="34" y="50" width="156" height="4" rx="2"/>
+</svg>

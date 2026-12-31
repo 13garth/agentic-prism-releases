@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: The Developer Market support
+    url: https://github.com/13garth/agentic-prism-releases/tree/main/guide/developer-market
+    about: Get help with profiles, CVs, hiring, interviews and invitations.
+  - name: The Extension Market support
+    url: https://github.com/13garth/agentic-prism-releases/tree/main/guide/extension-market
+    about: Get help with the catalog, creator profiles and publishing.

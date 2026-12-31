@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="224" height="56" viewBox="0 0 224 56" role="img">
+  <title>Agentic Prism Plugin</title>
+  <style>
+    .surface { fill: #f6f8fa; stroke: #cdd5df }
+    .label { fill: #1f2937 }
+    .accent { fill: #08798a }
+    @media (prefers-color-scheme: dark) {
+      .surface { fill: #161b22; stroke: #3d4755 }
+      .label { fill: #f0f6fc }
+      .accent { fill: #67e8f9 }
+    }
+  </style>
+  <rect class="surface" x="1" y="1" width="222" height="52" rx="10" stroke-width="1"/>
+  <g transform="translate(12 11) scale(.5)">
+    <rect x="3" y="3" width="58" height="58" rx="14" fill="#0a2543" stroke="#315f91" stroke-width="2"/>
+    <path d="M32 12 51 45 13 45Z" fill="none" stroke="#93c5fd" stroke-width="3" stroke-linejoin="round"/>
+    <path d="M32 20v7M20.5 41.5l7-4.4M43.5 41.5l-7-4.4" fill="none" stroke="#4f83ba" stroke-width="2.5" stroke-linecap="round"/>
+    <g stroke="#fff" stroke-opacity=".35" stroke-width=".35">
+    <circle cx="32" cy="14" r="7.8" fill="#60a5fa"/>
+    <circle cx="14.5" cy="46" r="7.8" fill="#67e8f9"/>
+    <circle cx="49.5" cy="46" r="7.8" fill="#c4b5fd"/>
+    </g>
+    <g fill="none" stroke="#fff" stroke-opacity=".12" stroke-width=".6">
+    <circle cx="32" cy="14" r="4.65"/>
+    <circle cx="14.5" cy="46" r="4.65"/>
+    <circle cx="49.5" cy="46" r="4.65"/>
+    </g>
+    <path d="M32 22 41 27.25v10.5L32 43l-9-5.25v-10.5Z" fill="#f4f8ff" stroke="#0a2543" stroke-width="2" stroke-linejoin="round"/>
+    <path fill="#0a2746" d="M28.5 30.5v-3a1 1 0 0 1 2 0v3h3v-3a1 1 0 0 1 2 0v3H36a.75.75 0 0 1 .75.75V32A4.75 4.75 0 0 1 33 36.64v1.11a1 1 0 0 1-2 0v-1.11A4.75 4.75 0 0 1 27.25 32v-.75a.75.75 0 0 1 .75-.75Z"/>
+  </g>
+  <text class="label" x="53" y="32" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="14" font-weight="600" letter-spacing="-.25">Agentic Prism Plugin</text>
+  <path d="m205 23 4 4-4 4" fill="none" stroke="#8593a5" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
